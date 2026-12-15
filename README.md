@@ -3,7 +3,6 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Link Check](https://github.com/fscorrupt/awesome-austria-apis/actions/workflows/link-check.yml/badge.svg)](https://github.com/fscorrupt/awesome-austria-apis/actions/workflows/link-check.yml)
 
 Eine kuratierte Übersicht kostenloser APIs und Open-Data-Quellen für Österreich. Die meisten Dienste sind ohne API-Key nutzbar, maschinenlesbar und unter freien Lizenzen (überwiegend **CC BY 4.0**) auch kommerziell einsetzbar.
 
@@ -77,6 +76,7 @@ Eine kuratierte Übersicht kostenloser APIs und Open-Data-Quellen für Österrei
 | **Strahlenfrühwarnsystem Österreich** | Automatische Gammastrahlung-Messwerte (Ortsdosisleistung) aus über 300 Stationen | [strahlenschutz.gv.at](https://www.strahlenschutz.gv.at/) | Keine | Web / OGD |
 | **Polleninformation Österreich** | Aktuelle Pollenbelastung & Prognosen für Österreich | [polleninformation.at](https://www.polleninformation.at/) | Keine | Web / Daten |
 | **GBIF** | Tier- & Pflanzenfunde in Österreich | [api.gbif.org/v1](https://api.gbif.org/v1/) | Keine | REST / JSON |
+| **Baumkataster (Wien, Linz, Innsbruck u. a.)** | Über 220.000 einzelne Stadtbäume mit Gattung, Pflanzjahr, Stammumfang, Höhe & Kronendurchmesser | [Wien (data.gv.at)](https://www.data.gv.at/datasets/c91a4635-8b7d-43fe-9b27-d95dec8392a7) / [Linz](https://www.data.gv.at/datasets/f660cf3f-afa9-4816-aafb-0098a36ca57d) / [Innsbruck](https://www.data.gv.at/datasets/920056c2-fd27-4616-8758-d55d658d2c04) | Keine | WFS / GeoJSON / CSV (`ogdwien:BAUMKATOGD`) |
 
 ---
 
@@ -166,7 +166,7 @@ Eine kuratierte Übersicht kostenloser APIs und Open-Data-Quellen für Österrei
 | **Statistik Austria STATcube** | Statistische Datenbank inkl. API-Zugang (z. B. via `STATcubeR`) | [statistik.at/statcube](https://www.statistik.at/datenbanken/statcube-statistische-datenbank) | Gratis API-Key (Basis) | REST / JSON |
 | **data.gv.at Meta-API** | 77.000+ Behördendaten & zentrale Meta-Suche | [data.gv.at/api/hub/repo](https://data.gv.at/api/hub/repo/) | Keine | REST / JSON / DCAT-AP (Suche unter `data.gv.at/api/hub/search/search`) |
 | **Open Data Portal Österreich** | Open Data aus Wirtschaft, Forschung & NGOs | [opendataportal.at](https://www.opendataportal.at/) | Keine | CKAN API |
-| **Landesportale** | Regionale OGD-Portale der Bundesländer | [Wien](https://data.wien.gv.at/), [Niederösterreich](https://www.noe.gv.at/noe/Open-Government-Data/Open-Government-Data.html), [Oberösterreich](https://www.data.gv.at/datasets?organization=land-oberoesterreich), [Salzburg](https://www.salzburg.gv.at/ogd), [Steiermark](https://data.steiermark.at/), [Kärnten](https://www.ktn.gv.at/), [Tirol](https://www.tirol.gv.at/data), [Vorarlberg](https://data.vorarlberg.gv.at/) | Keine | OGD |
+| **Landesportale** | Regionale OGD-Portale der Bundesländer | [Wien](https://data.wien.gv.at/), [Niederösterreich](https://www.noe.gv.at/noe/Open-Government-Data/Open-Government-Data.html), [Oberösterreich](https://www.data.gv.at/auftritte/land-oberoesterreich), [Salzburg](https://www.salzburg.gv.at/ogd), [Steiermark](https://data.steiermark.at/), [Kärnten](https://www.data.gv.at/auftritte/land-kaernten), [Tirol](https://www.tirol.gv.at/data), [Vorarlberg](https://data.vorarlberg.gv.at/) | Keine | OGD |
 
 ---
 
