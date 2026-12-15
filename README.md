@@ -17,13 +17,13 @@ Eine kuratierte Übersicht kostenloser APIs und Open-Data-Quellen für Österrei
 
 - [📍 Orte & Geodaten](#-orte--geodaten)
 - [🚆 Mobilität](#-mobilität)
-- [🌦️ Wetter & Natur](#-wetter--natur)
+- [⛅ Wetter & Natur](#-wetter--natur)
 - [⚡ Energie](#-energie)
-- [🏛️ Staat & Politik](#-staat--politik)
+- [📜 Staat & Politik](#-staat--politik)
 - [💼 Wirtschaft](#-wirtschaft)
 - [🏥 Gesundheit & Soziales](#-gesundheit--soziales)
 - [📚 Kultur, Wissen & Medien](#-kultur-wissen--medien)
-- [🍽️ Alltag](#-alltag)
+- [🏠 Alltag](#-alltag)
 - [📊 Datenportale](#-datenportale)
 - [🔗 Verwandte GitHub-Projekte](#-verwandte-github-projekte)
 - [🤝 Mitmachen (Contributing)](#-mitmachen-contributing)
@@ -62,7 +62,7 @@ Eine kuratierte Übersicht kostenloser APIs und Open-Data-Quellen für Österrei
 
 ---
 
-## 🌦️ Wetter & Natur
+## ⛅ Wetter & Natur
 
 | Name | Beschreibung | Endpunkt / Doku | Auth | Format / Hinweis |
 | :--- | :--- | :--- | :--- | :--- |
@@ -94,7 +94,7 @@ Eine kuratierte Übersicht kostenloser APIs und Open-Data-Quellen für Österrei
 
 ---
 
-## 🏛️ Staat & Politik
+## 📜 Staat & Politik
 
 | Name | Beschreibung | Endpunkt / Doku | Auth | Format / Hinweis |
 | :--- | :--- | :--- | :--- | :--- |
@@ -146,7 +146,7 @@ Eine kuratierte Übersicht kostenloser APIs und Open-Data-Quellen für Österrei
 
 ---
 
-## 🍽️ Alltag
+## 🏠 Alltag
 
 | Name | Beschreibung | Endpunkt / Doku | Auth | Format / Hinweis |
 | :--- | :--- | :--- | :--- | :--- |

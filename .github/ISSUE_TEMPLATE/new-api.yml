@@ -19,13 +19,13 @@ body:
       options:
         - "📍 Orte & Geodaten"
         - "🚆 Mobilität"
-        - "🌦️ Wetter & Natur"
+        - "⛅ Wetter & Natur"
         - "⚡ Energie"
-        - "🏛️ Staat & Politik"
+        - "📜 Staat & Politik"
         - "💼 Wirtschaft"
         - "🏥 Gesundheit & Soziales"
         - "📚 Kultur, Wissen & Medien"
-        - "🍽️ Alltag"
+        - "🏠 Alltag"
         - "📊 Datenportale"
     validations:
       required: true
