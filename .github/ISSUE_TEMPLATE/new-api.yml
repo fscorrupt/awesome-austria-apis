@@ -1,0 +1,66 @@
+name: Neue API vorschlagen
+description: Eine kostenlose API oder Open-Data-Quelle für Österreich vorschlagen
+title: "[Neue API] "
+labels:
+  - enhancement
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name der API
+      placeholder: z. B. OpenPLZ API
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategorie
+      options:
+        - "📍 Orte & Geodaten"
+        - "🚆 Mobilität"
+        - "🌦️ Wetter & Natur"
+        - "⚡ Energie"
+        - "🏛️ Staat & Politik"
+        - "💼 Wirtschaft"
+        - "🏥 Gesundheit & Soziales"
+        - "📚 Kultur, Wissen & Medien"
+        - "🍽️ Alltag"
+        - "📊 Datenportale"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Endpunkt / Doku-URL
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: auth
+    attributes:
+      label: Authentifizierung (Auth)
+      options:
+        - Keine
+        - Gratis API-Key
+        - Gratis Login
+    validations:
+      required: true
+
+  - type: input
+    id: format
+    attributes:
+      label: Format / Protokoll
+      placeholder: z. B. REST / JSON, GTFS, WFS / GeoJSON
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Kurzbeschreibung & Lizenzhinweis
+      placeholder: Wofür wird die API genutzt? Gibt es Besonderheiten oder Lizenzhinweise (z. B. CC BY 4.0)?
+    validations:
+      required: true

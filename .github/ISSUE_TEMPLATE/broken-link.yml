@@ -1,0 +1,33 @@
+name: Defekten Link oder Änderung melden
+description: Einen nicht erreichbaren Link, eine neue URL oder geänderte Auth-Bedingungen melden
+title: "[Link/Änderung] "
+labels:
+  - bug
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Betroffene API / URL
+      placeholder: z. B. RIS API (https://data.bka.gv.at/ris/api/v2.6/)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Art des Problems
+      options:
+        - Link tot / nicht erreichbar
+        - Neue URL / umgezogen
+        - Auth geändert
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / Ersatz-Link
+      placeholder: Was ist genau passiert und gibt es bereits eine aktualisierte URL oder Dokumentation?
+    validations:
+      required: true

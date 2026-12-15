@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contributing Guide (README-Format & Regeln)
+    url: https://github.com/fscorrupt/awesome-austria-apis/blob/main/CONTRIBUTING.md
+    about: Hinweise zu Aufnahmekriterien und dem Markdown-Tabellenformat für Pull Requests.
+  - name: data.gv.at (Offizielles Open Data Portal Österreich)
+    url: https://www.data.gv.at/
+    about: Zentrale Suche für über 77.000 österreichische Open-Government-Data-Datensätze.
